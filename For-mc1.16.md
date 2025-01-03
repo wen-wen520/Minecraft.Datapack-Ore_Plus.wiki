@@ -13,7 +13,8 @@ The table below shows the modified ore generation probabilities after the datapa
 It is important to note that the names of the packs do not reflect the directly multiplied probabilities from the vanilla rates, 
 but rather the extent to which the datapack modifies the original ore generation probabilities.
 
-The Ultra Datapack will also modify the range of ore generation, from 0 to 256, to make sure all ore can generate.
+>[!Note]
+>The Ultra Datapack will also modify the range of ore generation, from 0 to 256, to make sure all ore can generate.
 # Rate Table
 
 | Ore Name  | Ore Type | Vanilla Rate | Datapack x2  | Datapack x4  | Datapack Ultra |
@@ -32,3 +33,29 @@ The Ultra Datapack will also modify the range of ore generation, from 0 to 256, 
 | Quartz    | Deltas   | 32           | 40  | 80  | 128   |
 | Quartz    | Nether   | 32           | 40  | 80  | 128   |
 | Gold      | Nether   | 20           | 35  | 64  | 128   |
+
+## Explanation
+
+### Ore Name
+Name of the ore in game, some name may repeated in the table, please refer to ore type
+
+### Ore Type
+The type of ore
+- Ore: always mean the ore generated in overword without specific conditions or biome.
+- Deltas: use in the nether [need more info]
+- Extra: use for gold in Badlands [need more info]
+- Large: for Debris [need more info]
+- Small: for Debris [need more info]
+- Nether: use in the nether [need more info]
+
+### Vanilla Rate
+The ore generation rates
+
+Some of them don't found the vanilla file, so the rate got from estimate
+- Diamond
+- Debris (all)
+- Lapis
+
+### Datapack x
+
+The rate after modification of datapack
