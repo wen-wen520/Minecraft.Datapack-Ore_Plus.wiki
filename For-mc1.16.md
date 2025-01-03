@@ -1,12 +1,12 @@
 
-## Detail
+# Detail
 
 **Support Version:** `1.16.2 -1.16.5`
 
 **Datapack Format:** `6`
 
 
-## Datapack Info
+# Datapack Info
 
 The table below shows the modified ore generation probabilities after the datapack is applied. 
 
@@ -14,7 +14,7 @@ It is important to note that the names of the packs do not reflect the directly 
 but rather the extent to which the datapack modifies the original ore generation probabilities.
 
 The Ultra Datapack will also modify the range of ore generation, from 0 to 256, to make sure all ore can generate.
-## Rate Table
+# Rate Table
 
 | Ore Name  | Ore Type | Vanilla Rate | Datapack x2  | Datapack x4  | Datapack Ultra |
 |:----------:|:--------:|:------------:|:---:|:---:|:-----:|
