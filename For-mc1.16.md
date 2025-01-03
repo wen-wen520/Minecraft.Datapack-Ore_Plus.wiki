@@ -20,13 +20,13 @@ The Ultra Datapack will also modify the range of ore generation, from 0 to 256, 
 |:----------:|:--------:|:------------:|:---:|:---:|:-----:|
 | Coal      | Ore      | 20           | 35  | 64  | 128   |
 | Iron      | Ore      | 20           | 35  | 64  | 128   |
-| Lapis     | Ore      | 3            | 12  | 26  | 128   |
+| Lapis     | Ore      | 3            | 12  | 28  | 128   |
 | Gold      | Deltas   | 20           | 35  | 64  | 128   |
 | Gold      | Extra    | 20           | 35  | 64  | 128   |
-| Gold      | Ore      | 2            | 10  | 24  | 128   |
-| Redstone  | Ore      | 8            | 14  | 28  | 128   |
+| Gold      | Ore      | 2            | 10  | 26  | 128   |
+| Redstone  | Ore      | 8            | 14  | 30  | 128   |
 | Diamond   | Ore      | 1            | 8   | 24  | 128   |
-| Emerald   | Ore      | 5            | 12  | 32  | 128   |
+| Emerald   | Ore      | 5            | 12  | 28  | 128   |
 | Debris    | Large    | 1            | 8   | 24  | 128   |
 | Debris    | Small    | 1            | 8   | 24  | 128   |
 | Quartz    | Deltas   | 32           | 40  | 80  | 128   |
