@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<img src="https://github.com/wen-wen520/Minecraft.Datapack-Ore_Plus/blob/1.16.2-1.16.5/assets/icon/main.png?raw=true" alt="icon for this repo" style="width: 20%;">
-
 <h1>
 Ore Plus Datapack
 </h1>
