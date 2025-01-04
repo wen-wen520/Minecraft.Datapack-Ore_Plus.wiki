@@ -31,8 +31,9 @@ Increases the spawn rates of specific minerals, making resource gathering more e
 
 | Minecraft Version    | Datapack Format | Progress | Support Version |
 |:--------------------:|:---------------:|:--------:|:---------------:|
-| 1.16.2 - 1.16.5     | 6               | [ ]      | 1.0.0 - 1.0.1|
-| 1.17 - 1.17.1       | 7               | [ ]      | |
+| before 1.16.1       | below 5         | Not Support      | |
+| 1.16.2 - 1.16.5     | 6               | Supported      | 1.0.0 - 1.0.1|
+| 1.17 - 1.17.1       | 7               | Supporting      | |
 | 1.18 - 1.18.1       | 8               | [ ]      | |
 | 1.18.2              | 9               | [ ]      | |
 | 1.19 - 1.19.3       | 10              | [ ]      | |
@@ -45,3 +46,6 @@ Increases the spawn rates of specific minerals, making resource gathering more e
 | 1.21.1              | 48              | [ ]      | |
 | 1.21.2 - 1.21.3     | 57              | [ ]      | |
 | 1.21.4              | 61              | [ ]      | |
+
+Game version below `1.16.1` (Included) will not support\
+Since the key part to modify ore pre generated `worldgen` has not been introduced to datapack
