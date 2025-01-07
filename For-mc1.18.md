@@ -14,6 +14,8 @@ The table below shows the modified ore generation probabilities after the datapa
 It is important to note that the names of the packs do not reflect the directly multiplied probabilities from the vanilla rates, 
 but rather the extent to which the datapack modifies the original ore generation probabilities.
 
+>[!Tip]
+>After this version, Ultra Datapack will not generate ore on the surface.
 
 | Ore Type   | Ore Name        | Vanilla Rate | Datapack x2      | Datapack x4      | Datapack Ultra |
 |:----------:|:---------------:|:------------:|:----------------:|:----------------:|:--------------:|
