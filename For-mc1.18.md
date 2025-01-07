@@ -32,7 +32,7 @@ but rather the extent to which the datapack modifies the original ore generation
 | Ore        | Gold            | 4            | 10               | 20               | 256            |
 | Deltas     | Gold            | 20           | 35               | 80               | 256            |
 | Extra      | Gold            | 50           | 90               | 200              | 256            |
-| Lower      | Gold            | 0-1          | 6,12             | 18,24            | 256            |
+| Lower      | Gold            | [0,1]        | [6,12]           | [18,24]          | 256            |
 | Nether     | Gold            | 10           | 20               | 40               | 256            |
 | Middle     | Iron            | 10           | 20               | 40               | 256            |
 | Small      | Iron            | 10           | 20               | 40               | 256            |
