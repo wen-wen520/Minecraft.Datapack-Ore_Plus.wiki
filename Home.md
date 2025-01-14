@@ -31,13 +31,13 @@ Increases the spawn rates of specific minerals, making resource gathering more e
 
 | Minecraft Version    | Datapack Format | Progress | Support Version |
 |:--------------------:|:---------------:|:--------:|:---------------:|
-| before 1.16.1       | below 5         | Not Support      | |
-| 1.16.2 - 1.16.5     | 6               | Supported      | 1.0.0 - 1.0.1|
-| 1.17 - 1.17.1       | 7               | Supporting      | |
-| 1.18 - 1.18.1       | 8               | [ ]      | |
-| 1.18.2              | 9               | [ ]      | |
-| 1.19 - 1.19.3       | 10              | [ ]      | |
-| 1.19.4              | 12              | [ ]      | |
+| before 1.16.1       | below 5         | Not Support     | |
+| 1.16.2 - 1.16.5     | 6               | Supported       | |
+| 1.17 - 1.17.1       | 7               | Supported       | |
+| 1.18 - 1.18.1       | 8               | Supported       | |
+| 1.18.2              | 9               | Supported       | |
+| 1.19 - 1.19.3       | 10              | Supported       | |
+| 1.19.4              | 12              | Supported       | |
 | 1.20 - 1.20.1       | 15              | [ ]      | |
 | 1.20.2              | 18              | [ ]      | |
 | 1.20.3 - 1.20.4     | 26              | [ ]      | |
