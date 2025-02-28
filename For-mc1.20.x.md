@@ -5,7 +5,9 @@
 
 **Datapack Format:** `15 18 26 41`
 
-**[Download ⬇️](https://modrinth.com/datapack/ore_plus/versions?g=1.20.6)**
+**[Download ⬇️](https://modrinth.com/datapack/ore_plus/versions?g=1.20.6&l=datapack)**
+
+**[Download Mod ⬇️](https://modrinth.com/datapack/ore_plus/versions?g=1.20.6&l=fabric)** (for Fabric Forge NeoForge Quilt)
 
 # Datapack Info
 
