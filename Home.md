@@ -31,21 +31,21 @@ Increases the spawn rates of specific minerals, making resource gathering more e
 
 | Minecraft Version    | Datapack Format | Progress | Support Version |
 |:--------------------:|:---------------:|:--------:|:---------------:|
-| before 1.16.1       | below 5         | Not Support     | |
-| 1.16.2 - 1.16.5     | 6               | Supported       | |
-| 1.17 - 1.17.1       | 7               | Supported       | |
-| 1.18 - 1.18.1       | 8               | Supported       | |
-| 1.18.2              | 9               | Supported       | |
-| 1.19 - 1.19.3       | 10              | Supported       | |
-| 1.19.4              | 12              | Supported       | |
-| 1.20 - 1.20.1       | 15              | [ ]      | |
-| 1.20.2              | 18              | [ ]      | |
-| 1.20.3 - 1.20.4     | 26              | [ ]      | |
-| 1.20.5 - 1.20.6     | 41              | [ ]      | |
-| 1.21                | 47              | [ ]      | |
-| 1.21.1              | 48              | [ ]      | |
-| 1.21.2 - 1.21.3     | 57              | [ ]      | |
-| 1.21.4              | 61              | [ ]      | |
+| before 1.16.1       | below 5         | ❎ Not Support     | |
+| 1.16.2 - 1.16.5     | 6               | ✅ Supported       | |
+| 1.17 - 1.17.1       | 7               | ✅ Supported       | |
+| 1.18 - 1.18.1       | 8               | ✅ Supported       | |
+| 1.18.2              | 9               | ✅ Supported       | |
+| 1.19 - 1.19.3       | 10              | ✅ Supported       | |
+| 1.19.4              | 12              | ✅ Supported       | |
+| 1.20 - 1.20.1       | 15              | ✅ Supported       | 2.15.41.x |
+| 1.20.2              | 18              | ✅ Supported       | 2.15.41.x |
+| 1.20.3 - 1.20.4     | 26              | ✅ Supported       | 2.15.41.x |
+| 1.20.5 - 1.20.6     | 41              | ✅ Supported       | 2.15.41.x |
+| 1.21                | 47              | ✅ Supported       | 2.48.61.x |
+| 1.21.1              | 48              | ✅ Supported       | 2.48.61.x |
+| 1.21.2 - 1.21.3     | 57              | ✅ Supported       | 2.48.61.x |
+| 1.21.4              | 61              | ✅ Supported       | 2.48.61.x |
 
 Game version below `1.16.1` (Included) will not support\
 Since the key part to modify ore pre generated `worldgen` has not been introduced to datapack
