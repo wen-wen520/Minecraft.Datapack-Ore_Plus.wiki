@@ -1,9 +1,9 @@
 
 # Detail
 
-**Support Version:** `1.21 - 1.21.4`
+**Support Version:** `1.21 - 1.21.5`
 
-**Datapack Format:** `48 57 61`
+**Datapack Format:** `48 57 61 71`
 
 **[Download Datapack ⬇️](https://modrinth.com/datapack/ore_plus/versions?g=1.21.4&l=datapack)**
 
