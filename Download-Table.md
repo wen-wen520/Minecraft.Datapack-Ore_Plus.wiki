@@ -14,7 +14,7 @@ It is always recommended to use the latest release version, as alpha or beta ver
 
 | Game Version       | Support | Download Datapack                                                                                  | Download Mod                                                                                     |
 |--------------------|:-------:|------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| before 1.16.1      |    ❎    |                                                                                          |                                                                                         |
+| before 1.16.2      |    ❎    |                                                                                          |                                                                                         |
 | 1.16.2 - 1.16.5    |    ✅    | [⬇️ Datapack](https://modrinth.com/datapack/ore_plus/versions?g=1.16.5&l=datapack)        | [⬇️ Mod](https://modrinth.com/datapack/ore_plus/versions?g=1.16.5&l=fabric)         |
 | 1.17 - 1.17.1      |    ✅    | [⬇️ Datapack](https://modrinth.com/datapack/ore_plus/versions?g=1.17&l=datapack)         | [⬇️ Mod](https://modrinth.com/datapack/ore_plus/versions?g=1.17&l=fabric)          |
 | 1.18 - 1.18.1      |    ✅    | [⬇️ Datapack](https://modrinth.com/datapack/ore_plus/versions?g=1.18.1&l=datapack)       | [⬇️ Mod](https://modrinth.com/datapack/ore_plus/versions?g=1.18.1&l=fabric)        |
@@ -22,5 +22,5 @@ It is always recommended to use the latest release version, as alpha or beta ver
 | 1.19 - 1.19.3      |    ✅    | [⬇️ Datapack](https://modrinth.com/datapack/ore_plus/versions?g=1.19.3&l=datapack)       | [⬇️ Mod](https://modrinth.com/datapack/ore_plus/versions?g=1.19.3&l=fabric)        |
 | 1.19.4             |    ✅    | [⬇️ Datapack](https://modrinth.com/datapack/ore_plus/versions?g=1.19.4&l=datapack)       | [⬇️ Mod](https://modrinth.com/datapack/ore_plus/versions?g=1.19.4&l=fabric)        |
 | 1.20 - 1.20.6      |    ✅    | [⬇️ Datapack](https://modrinth.com/datapack/ore_plus/versions?g=1.20.6&l=datapack)       | [⬇️ Mod](https://modrinth.com/datapack/ore_plus/versions?g=1.20.6&l=fabric)        |
-| 1.21 - 1.21.4      |    ✅    | [⬇️ Datapack](https://modrinth.com/datapack/ore_plus/versions?g=1.21.4&l=datapack)       | [⬇️ Mod](https://modrinth.com/datapack/ore_plus/versions?g=1.21.4&l=fabric)        |
-| after 1.21.4       |    ❎    |        |         |
+| 1.21 - 1.21.6      |    ✅    | [⬇️ Datapack](https://modrinth.com/datapack/ore_plus/versions?g=1.21.4&l=datapack)       | [⬇️ Mod](https://modrinth.com/datapack/ore_plus/versions?g=1.21.6&l=fabric)        |
+| after 1.21.6       |    ❎    |        |         |
