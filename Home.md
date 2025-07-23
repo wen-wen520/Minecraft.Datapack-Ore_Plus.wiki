@@ -47,6 +47,8 @@ Increases the spawn rates of specific minerals, making resource gathering more e
 | 1.21.2 - 1.21.3     | 57              | ✅ Supported       | 2.48.61.x |
 | 1.21.4              | 61              | ✅ Supported       | 2.48.61.x |
 | 1.21.5              | 71              | ✅ Supported       | 2.48.71.x |
+| 1.21.6              | 80              | ✅ Supported       | 2.48.80.x |
+| 1.21.7 - 1.21.8     | 81              | ✅ Supported       | 2.48.81.x |
 
 Game version below `1.16.1` (Included) will not support\
 Since the key part to modify ore pre generated `worldgen` has not been introduced to datapack
