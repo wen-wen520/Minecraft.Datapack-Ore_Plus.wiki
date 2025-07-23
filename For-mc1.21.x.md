@@ -1,13 +1,13 @@
 
 # Detail
 
-**Support Version:** `1.21 - 1.21.5`
+**Support Version:** `1.21 - 1.21.8`
 
-**Datapack Format:** `48 57 61 71`
+**Datapack Format:** `48 57 61 71 80 81`
 
-**[Download Datapack ⬇️](https://modrinth.com/datapack/ore_plus/versions?g=1.21.4&l=datapack)**
+**[Download Datapack ⬇️](https://modrinth.com/datapack/ore_plus/versions?g=1.21.8&l=datapack)**
 
-**[Download Mod ⬇️](https://modrinth.com/datapack/ore_plus/versions?g=1.21.4&l=fabric)** (for Fabric Forge NeoForge Quilt)
+**[Download Mod ⬇️](https://modrinth.com/datapack/ore_plus/versions?g=1.21.8&l=fabric)** (for Fabric Forge NeoForge Quilt)
 
 # Datapack Info
 
